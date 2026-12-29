@@ -1,0 +1,19 @@
+ENTRADA — ISO original de PlayStation 2, Japón NTSC-J
+Hokuto no Ken · SLPM_666.60 · versión 1.00
+Adaptador experimental para Linux ARM64, SDL2, GLES 3 y audio ALSA.
+Tamaño de tu ISO en bytes = 4610785280
+SHA-256 de la ISO = a0dbc21778cb7c07b1b3f105af9a1aeaab89ded87f5d56fe39f79c783ab3f54c
+El ZIP no contiene la imagen, partidas ni una BIOS.
+Extrae Hokuto no Ken.sh y la carpeta hokutonoken en ports.
+Copia solo la ISO a hokutonoken/gamedata en una tarjeta compatible con su tamaño.
+El lanzador verifica los datos y los utiliza sin modificar el disco original.
+Para ahorrar espacio o usar FAT32 abre Preparar Hokuto no Ken en PC.cmd en Windows con Python 3.9+
+y selecciona la ISO. También puedes arrastrarla encima del CMD.
+Copia la carpeta hokutonoken y el .sh a ports una vez terminada la preparación.
+Si usas la versión compacta basta con hokuto.p2d y hokuto.p2d.sha256 en gamedata.
+Conserva state al actualizar. R3 alterna el contador de FPS, inicialmente oculto.
+Select + Start vuelve a Ports.
+En XiFan R36Max con el perfil original, el lanzador ajusta temporalmente el mínimo
+de la GPU dentro de las frecuencias del firmware y lo restaura al salir.
+Para desactivarlo crea sin_perfil_gpu.txt dentro de hokutonoken. El registro queda en hokutonoken/logs/ports.log.
+Combate Arcade en R36S Max, dArkOS4Clone, con entradas simuladas. Media de 59,75 FPS en combate activo (1950..3310, 0 cortes de búfer) con el perfil temporal de 300 MHz; corregido el artefacto cuadrado traslúcido en auras y destellos de combate (soporte exacto de GL_DST_ALPHA / glBlendFuncSeparate y modos ALPHA del GS verificado frente a referencia por software). No se comprobó la campaña completa ni la escucha por altavoz.
