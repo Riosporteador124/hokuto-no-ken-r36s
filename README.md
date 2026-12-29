@@ -5,13 +5,31 @@
 <a href="https://github.com/Riosporteador124/hokuto-no-ken-r36s/releases/download/2026-12-29/hokuto-no-ken-r36s.zip"><img src="https://img.shields.io/badge/Descargar_port-ZIP-c81f35?style=for-the-badge" alt="Descargar port ZIP"></a>
 <a href="https://riosporteador124.github.io/ports-by-dani/#ports"><img src="https://img.shields.io/badge/Ports_by_Dani-Cat%C3%A1logo-24292f?style=for-the-badge" alt="Ports by Dani · Catálogo"></a>
 </p>
-<p align="center"><a href="#instalación">Instalación</a> · <a href="#controles">Controles</a> · <a href="#rendimiento">Rendimiento</a> · <a href="#solución-de-problemas">Ayuda</a> · <a href="https://github.com/Riosporteador124/hokuto-no-ken-r36s/releases/tag/2026-12-29">Ver release</a></p>
+<p align="center"><a href="#gameplay">Gameplay</a> · <a href="#instalación">Instalación</a> · <a href="#controles">Controles</a> · <a href="#rendimiento">Rendimiento</a> · <a href="#solución-de-problemas">Ayuda</a> · <a href="https://github.com/Riosporteador124/hokuto-no-ken-r36s/releases/tag/2026-12-29">Ver release</a></p>
 
 **Port de la edición japonesa de PS2 para portátiles Linux ARM64.** Necesitas tu propia ISO **SLPM-66660**. PortsDani registró **59,75 FPS de media en combate** en R36S Max.
 
 Descarga [hokuto-no-ken-r36s.zip](https://github.com/Riosporteador124/hokuto-no-ken-r36s/releases/download/2026-12-29/hokuto-no-ken-r36s.zip) para jugar. El ZIP de código de GitHub contiene los scripts, los avisos de licencia y la [guía en texto](Guia.txt). El ejecutable ARM64 y las bibliotecas se distribuyen en la descarga del port.
 
 El port permite jugar directamente desde tu ISO de PS2 o preparar una copia compacta que ocupa **520,23 MiB**. Conserva los gráficos y el sonido del disco original. El ZIP del port incluye el lanzador, el ejecutable ARM64, el preparador de Windows y las bibliotecas de compatibilidad. Cada jugador aporta su propia imagen del juego.
+
+## Gameplay
+
+**Kenshiro contra Heart** · Cinco fotogramas consecutivos del combate en modo Arcade. Pulsa cualquier captura para abrir el PNG original.
+
+<p align="center">
+  <a href="capturas/kenshiro-heart-2968.png"><img src="capturas/kenshiro-heart-2968.png" width="70%" alt="Kenshiro contra Heart, fotograma 2968"></a>
+</p>
+
+<p align="center">
+  <a href="capturas/kenshiro-heart-2969.png"><img src="capturas/kenshiro-heart-2969.png" width="48%" alt="Kenshiro contra Heart, fotograma 2969"></a>
+  <a href="capturas/kenshiro-heart-2970.png"><img src="capturas/kenshiro-heart-2970.png" width="48%" alt="Kenshiro contra Heart, fotograma 2970"></a>
+</p>
+
+<p align="center">
+  <a href="capturas/kenshiro-heart-2971.png"><img src="capturas/kenshiro-heart-2971.png" width="48%" alt="Kenshiro contra Heart, fotograma 2971"></a>
+  <a href="capturas/kenshiro-heart-2972.png"><img src="capturas/kenshiro-heart-2972.png" width="48%" alt="Kenshiro contra Heart, fotograma 2972"></a>
+</p>
 
 ## Ficha del port
 
