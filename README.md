@@ -1,6 +1,6 @@
 <h1 align="center">Hokuto no Ken para R36S y R36S Max</h1>
 <p align="center"><strong>Shinpan no Sōsōsei Kengō Retsuden</strong><br>PortsDani · PlayStation 2 · NTSC-J · Linux ARM64 · 4:3</p>
-<p align="center"><img src="https://raw.githubusercontent.com/Riosporteador124/ports-by-dani/main/assets/portsdani.png" width="220" alt="PortsDani"></p>
+<p align="center"><img src="portada.jpg" width="380" alt="Hokuto no Ken · Carátula japonesa de PlayStation 2"></p>
 <p align="center">
 <a href="https://github.com/Riosporteador124/hokuto-no-ken-r36s/releases/download/2026-12-29/hokuto-no-ken-r36s.zip"><img src="https://img.shields.io/badge/Descargar_port-ZIP-c81f35?style=for-the-badge" alt="Descargar port ZIP"></a>
 <a href="https://riosporteador124.github.io/ports-by-dani/#ports"><img src="https://img.shields.io/badge/Ports_by_Dani-Cat%C3%A1logo-24292f?style=for-the-badge" alt="Ports by Dani · Catálogo"></a>
@@ -272,6 +272,7 @@ El preparador genera `hokuto.p2d.sha256` junto al archivo compacto. Mantén ambo
 
 ## Créditos y licencias
 
+- **Carátula** · Edición japonesa de PS2, [imagen de JapanZon](https://www.japanzon.com/en/game/34314-sega-hokuto-no-ken-fist-of-the-north-star-for-playstation-2-4974365831882.html).
 - **PortsDani** · Adaptación para portátiles ARM64, optimizaciones, integración, preparador y pruebas.
 - **Samir Nuri y exoteric33** · Base de recompilación y entorno de ejecución de PS2, `ps2-native-recomp`.
 - **PortCompat y PortMaster** · Integración del lanzador, perfiles de mando y entorno de ejecución.
